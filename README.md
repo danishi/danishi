@@ -46,7 +46,7 @@ Looking for [GitHub sponsors](https://github.com/sponsors/danishi) 💖 or you c
 ## 🎤 Talks & Workshops
 | Date | Event | Link |
 |:-----|:------|:----:|
-| 2026/12/16 | Session at Generative AI Conference 2026            | [🔗 Details](https://events.nikkeibp.co.jp/event/2026/nbgac261216/) |
+| 2026/12/16 | Session at Generative AI Conference 2026            | [🔗 Details](https://revent.8card.net/columns/67kloe3mip) |
 | 2026/11/27 | Session at Data + AI World Tour Tokyo 2026          | [🔗 Details](https://cloudpack.jp/event/data-ai-world-tour-tokyo-26/) |
 | 2026/08/04 | Session at AX Day 2026 August | [🔗 Details](https://event.shoeisha.jp/axday/20260804/session/6921) |
 | 2026/07/31 | Lightning talk at Google Cloud Next Tokyo '26 | [📊 Slides](https://speakerdeck.com/danishi/xian-chang-deshi-eru-agent-development-kit-adk-to-slack-bot-deshe-nei-tasukuwoezientohua) |
